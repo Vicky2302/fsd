@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,  initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+    </style>
+</head>
+<body>
+    <h1 id ="a1">Event handling</h1>
+    <button id="a2">this is button</button>
+    <br>
+    <div id="c1">
+        <button ondblclick="addelement()">change message</button>
+        <p id="c2">
+            click the above button to change this message.
+        </p>
+    </div>
+    <script>
+        function change(){
+            let mc=document.getElementById("c2");
+            mc.textContent="message changed.";
+        }
+        function handleClick(){
+            alert("you clicked!");
+        }
+        function handleMouseOver(){
+            alert("Mouse over!");
+        }
+        function handleMouseOut(){
+            console.log("Mouse out of button !");
+        }
+        function handlePageLoad(){
+            console.log("Mouse over!");
+        }
+        function addelement(){
+            let contentdiv=document.querySelector("#c1");
+            let newele=document.createElement("p");
+            newele.textContent="this is created now";
+            newele.classList.add("highlight");
+            contentdiv.appendChild(newele);
+        }
+        let a1=document.getElementById("a1");
+        let a2=document.getElementById("a2");
+        a1.addEventListener("click",handleClick);
+        a2.addEventListener("mouseover",handleMouseOver);
+        a2.addEventListener("mouseout",handleMouseOut);
+        window.onload
+    </script>
+</body>
+</html>
